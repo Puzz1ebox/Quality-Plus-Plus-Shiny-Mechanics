@@ -1,3 +1,11 @@
+Version: 1.0.0
+Date: 04JUL26
+  Changes:
+    - Steamlined shiny probability rate to align with new mod philosophy.
+    - Removed special stats for each shiny rarity. (Will be expanded upon in new mod)
+    - Slightly tuned downwards the level of shiny qualities.
+    - Refactored design based on new philosophy.
+---------------------------------------------------------------------------------------------------
 Version: 0.0.4
 Date: 18JUL25
   Changes:

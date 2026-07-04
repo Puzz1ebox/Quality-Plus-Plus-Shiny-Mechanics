@@ -1,12 +1,12 @@
 #Quality++  |  Shiny Mechanics
 
-An expansion to the quality system that adds extremely rare, powerful, intermittent qualities to the game. Shiny qualities contain unique abilities. Does not require Quality++ | Extended Qualities to function.
+An expansion to the quality system that adds extremely rare, powerful, intermittent qualities to the game. Shiny qualities are always slightly better than the highest rarity found within a bracket. Does not require Quality++ | Extended Qualities to function.
 
 It currently adds a variant to each of the qualities included in factorio, with the exception of normal.
-If you have the Quality++  |  Extended Qualities mod installed, it adds shiny variants of those qualities to the game as well.
-Each of these qualities has a 1/1000 chance of occurring during an upgrade event. This is intended to feel similar to shiny hunting in games similar to Pokémon.
+If you have the Quality++ | Extended Qualities mod installed, it adds shiny variants of those qualities to the game as well. [This is not required]
+Each of these qualities has a 1/8192 chance of occurring during *any* upgrade event. This is intended to feel similar to shiny hunting in games similar to Pokémon.
 
-The goal of this mod is to offer you even more way to play around with the quality system.
+The goal of this mod is to offer you even more ways to play around with the quality system.
 
 ##Settings
 
@@ -21,54 +21,47 @@ More options will become available as the mod expands and/or compatibility widen
 
 Other mods that unlock qualities under modified conditions
 Customizable Quality Names
-Quality++  |  Extended Qualities
+Quality++ | Extended Qualities
+
+*** You can run this purely with just the vanilla qualities mod. It will NOT add extended qualities if you choose to do this. ***
 
 ##Bug Reporting
-***Please report any issues you encounter on the discussions page.***
+***Please report any issues you encounter on GitHub.***
 
-##Modded Content and Strategy
-The ***only*** way to acquire shiny variants of machines is to use ingredients directly below the desired quality, and to build the machine directly.
-E.g. use Epic ingredients if you were fishing for Legendary: Shiny quality.
-Intermediate and raw materials that are of the Shiny variant are useless. 
-This is due to the added qualities being marked as hidden (intended).
+##Modded Content and Philosophy
+The ***only*** way to acquire shiny variants of machines/final products is to attempt to craft that machine inside of a machine that has quality modules slotted into it. Thats it.
+Intermediate and raw materials that are of a shiny variant are useless and should be discarded or tossed into lava. The only thing you should care about are final products.
+There are some very complex tricks that you can do with combinators in order to use shiny intermediate ingredients to craft a final product, but that is not the way the mod was intended to be played. Though I encourage you to try your best.
+
+This is due to the added shiny qualities being marked as hidden (intended).
 
 Reference the pictures above to get an idea of what this means for you.
 
-As it stands, the shiny variants of the qualities are all intended to have a unique, powerful attribute, as well as being assigned a level of 21.
-***Most of these attributes will do nothing until the next release of Factorio***
+Having a shiny machine be created should be a special event. All of the shiny qualities have a similar power level and are all slightly better than legendary.
+If you have Quality++ | Extended Qualities installed, you will get additional shiny qualities that will be slightly better than artifactual.
 
-The unique attributes are as follows:
+Let the hunt begin!
 
-    All Shiny Qualities:
-       Level: 21
+Stats (Broadly)
+
+    Vanilla Qualities (Shiny):
+      level: 6
+      beacon_power_usage_multiplier = 1/8,
+	   mining_drill_resource_drain_multiplier = 1/8,
+	   science_pack_drain_multiplier = 94/100,
+	   crafting_machine_energy_usage_multiplier = 2/3,
+	   locomotive_power_multiplier=2.2,
+	   rolling_stock_max_speed_multiplier=1.18,
     
-    Uncommon: Shiny
-       mining_drill_resource_drain_multiplier: 0.01
+    Extended Qualities (Shiny):
+      level: 11
+      beacon_power_usage_multiplier = 1/25,
+      mining_drill_resource_drain_multiplier = 1/25,
+      science_pack_drain_multiplier = 89/100,
+      crafting_machine_energy_usage_multiplier = 1/5,
+      locomotive_power_multiplier=3.4,
+      rolling_stock_max_speed_multiplier=1.33,
 
-    Rare: Shiny
-       accumulator_capacity_multiplier: 1000
+Note: This mod used to be focused around hunting for shiny qualities within a certain rarity, for specialty stats. This is no longer the predominant philosophy of this mod. Instead, this mod has been shifted to be purely a mod that should create moments of excitement when a shiny event occurs.
 
-    Epic: Shiny
-       electric_pole_supply_area_distance_bonus: 50
-       electric_pole_wire_reach_bonus: 50
-
-    Legendary: Shiny
-       inserter_speed_multiplier: 1 + 0.6 * 20
-
-    ***If you have the other Quality++ mods installed:***
-    
-    Mythical: Shiny
-       tool_durability_multiplier: 1000
-
-    Masterwork: Shiny
-       logistic_cell_charging_energy_multiplier: 20
-
-    Wondrous: Shiny
-       crafting_machine_energy_usage_multiplier: 0.01
-
-    Artifactual: Shiny
-       equipment_grid_width_bonus: 30
-       equipment_grid_height_bonus: 30
-
-***Looking for testers to determine if this is balanced.***
 ***Please contribute constructive feedback if you have an idea!***
