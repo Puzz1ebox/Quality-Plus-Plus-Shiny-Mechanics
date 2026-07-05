@@ -1,5 +1,10 @@
-Version: 1.0.0
+Version: 1.0.1
 Date: 04JUL26
+  Changes:
+    - Added settings menu so that the user can balance the mod as they see fit.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 03JUL26
   Changes:
     - Steamlined shiny probability rate to align with new mod philosophy.
     - Removed special stats for each shiny rarity. (Will be expanded upon in new mod)

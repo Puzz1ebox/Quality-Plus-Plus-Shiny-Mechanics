@@ -47,11 +47,11 @@ Stats (Broadly)
     Vanilla Qualities (Shiny):
       level: 6
       beacon_power_usage_multiplier = 1/8,
-	   mining_drill_resource_drain_multiplier = 1/8,
-	   science_pack_drain_multiplier = 94/100,
-	   crafting_machine_energy_usage_multiplier = 2/3,
-	   locomotive_power_multiplier=2.2,
-	   rolling_stock_max_speed_multiplier=1.18,
+      mining_drill_resource_drain_multiplier = 1/8,
+      science_pack_drain_multiplier = 94/100,
+      crafting_machine_energy_usage_multiplier = 2/3,
+      locomotive_power_multiplier=2.2,
+      rolling_stock_max_speed_multiplier=1.18,
     
     Extended Qualities (Shiny):
       level: 11
@@ -62,6 +62,6 @@ Stats (Broadly)
       locomotive_power_multiplier=3.4,
       rolling_stock_max_speed_multiplier=1.33,
 
-Note: This mod used to be focused around hunting for shiny qualities within a certain rarity, for specialty stats. This is no longer the predominant philosophy of this mod. Instead, this mod has been shifted to be purely a mod that should create moments of excitement when a shiny event occurs.
+Notea: This mod used to be focused around hunting for shiny qualities within a certain rarity, for specialty stats. This is no longer the predominant philosophy of this mod. Instead, this mod has been shifted to be purely a mod that should create moments of excitement when a shiny event occurs.
 
 ***Please contribute constructive feedback if you have an idea!***

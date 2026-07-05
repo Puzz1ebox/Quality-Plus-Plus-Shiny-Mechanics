@@ -187,46 +187,61 @@ if mods["Quality-Plus-Plus"] then
 		["artifactual-shiny"] = "artifactualShiny",
 	}
 
-	local enabled = {}
+	-- Construct the exact active sequence of Mod qualities (and their Shinies)
+	local full_chain = {}
 	for _, q in ipairs(mod_qualities) do
-		if settings.startup["sep-multiplier-header-m-"..q].value then
-			table.insert(enabled, q.."-shiny")
-		end
-	end
-
-	for _, q in ipairs(mod_shiny_qualities) do
-		local def_shiny = table.deepcopy(shiny_mod_defs[q])
-		data:extend{ def_shiny }
-	end
-
-	for idx, q in ipairs(enabled) do
-		local shiny_key = shiny_key_map[q]
-		local def_shiny = shiny_key and table.deepcopy(shiny_mod_defs[shiny_key])
-		local def = data.raw.quality[q:gsub("-shiny", "")]
-		local next_q = enabled[idx+1]
-		if def_shiny and def then
-			-- Always set .next for def_shiny
-			def_shiny.next = def.name
-			-- UNCOMMENT FOR TESTING ONLY: def_shiny.hidden = false
-			-- Only set .next for def if there is a next_q
-			if next_q then
-				def.next = next_q
+		local base_enabled = settings.startup["sep-multiplier-header-m-"..q].value
+		if base_enabled then
+			local shiny_enabled = settings.startup["sep-multiplier-header-s-"..q.."-shiny"].value
+			if shiny_enabled then
+				table.insert(full_chain, q.."-shiny")
 			end
-			data:extend{ def_shiny }
+			table.insert(full_chain, q)
 		end
 	end
 
-	local first_q = enabled[1]
-	if first_q and data.raw.quality["legendary"] then
-		local legendary = data.raw.quality["legendary"]
-		legendary.next = first_q
+	-- Interweave them safely based on what is actually present in the chain
+	for i = 1, #full_chain do
+		local current_q = full_chain[i]
+		local next_q = full_chain[i+1] -- Can be nil at the end
+		
+		if string.match(current_q, "%-shiny$") then
+			-- It is a Shiny quality: create it, point to next, and extend
+			local shiny_key = shiny_key_map[current_q]
+			local def_shiny = shiny_key and table.deepcopy(shiny_mod_defs[shiny_key])
+			if def_shiny then
+				if next_q then
+					def_shiny.next = next_q
+				else
+					def_shiny.next = nil
+				end
+				data:extend{ def_shiny }
+			end
+		else
+			-- It is a Base quality (already made by Quality++): just update its .next pointer
+			local def_base = data.raw.quality[current_q]
+			if def_base then
+				if next_q then
+					def_base.next = next_q
+				else
+					def_base.next = nil
+				end
+			end
+		end
+	end
+
+	-- Connect the end of the vanilla qualities (Legendary) to the start of our mod chain
+	local first_in_chain = full_chain[1]
+	if first_in_chain and data.raw.quality["legendary"] then
+		data.raw.quality["legendary"].next = first_in_chain
 	end
 end
 
--- If you are using the mod, you definitely want this.
-
+-- Standard shiny qualities
 for _, q in ipairs(shiny_qualities) do
 	local def_shiny = table.deepcopy(shiny_std_defs[q])
-	-- UNCOMMENT FOR TESTING ONLY: def_shiny.hidden = false
-	data:extend{ def_shiny }
+	if settings.startup["sep-multiplier-header-s-" .. def_shiny.name].value then
+		data:extend{ def_shiny }
+	end
 end
+
