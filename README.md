@@ -10,12 +10,10 @@ The goal of this mod is to offer you even more ways to play around with the qual
 
 ## Settings
 
-***Eventually there will be settings for you to adjust to your liking.***
 
 If you enable/disable qualities included in the other Quality++ mods, the shiny qualities will dynamically stitch together the proper quality chain.
 If you have Customizable Quality Names installed, the quality names will be added, appended with the ": Shiny" string.
 
-More options will become available as the mod expands and/or compatibility widens.
 
 ## Compatibility 
 
@@ -25,7 +23,7 @@ Quality++ | Extended Qualities
 
 *** You can run this purely with just the vanilla qualities mod. It will NOT add extended qualities if you choose to do this. ***
 
-##Bug Reporting
+## Bug Reporting
 ***Please report any issues you encounter on GitHub.***
 
 ## Modded Content and Philosophy
