@@ -1,4 +1,4 @@
-#Quality++  |  Shiny Mechanics
+# Quality++  |  Shiny Mechanics
 
 An expansion to the quality system that adds extremely rare, powerful, intermittent qualities to the game. Shiny qualities are always slightly better than the highest rarity found within a bracket. Does not require Quality++ | Extended Qualities to function.
 
@@ -8,7 +8,7 @@ Each of these qualities has a 1/8192 chance of occurring during *any* upgrade ev
 
 The goal of this mod is to offer you even more ways to play around with the quality system.
 
-##Settings
+## Settings
 
 ***Eventually there will be settings for you to adjust to your liking.***
 
@@ -17,7 +17,7 @@ If you have Customizable Quality Names installed, the quality names will be adde
 
 More options will become available as the mod expands and/or compatibility widens.
 
-##Compatibility 
+## Compatibility 
 
 Other mods that unlock qualities under modified conditions
 Customizable Quality Names
@@ -28,7 +28,7 @@ Quality++ | Extended Qualities
 ##Bug Reporting
 ***Please report any issues you encounter on GitHub.***
 
-##Modded Content and Philosophy
+## Modded Content and Philosophy
 The ***only*** way to acquire shiny variants of machines/final products is to attempt to craft that machine inside of a machine that has quality modules slotted into it. Thats it.
 Intermediate and raw materials that are of a shiny variant are useless and should be discarded or tossed into lava. The only thing you should care about are final products.
 There are some very complex tricks that you can do with combinators in order to use shiny intermediate ingredients to craft a final product, but that is not the way the mod was intended to be played. Though I encourage you to try your best.
@@ -62,6 +62,6 @@ Stats (Broadly)
       locomotive_power_multiplier=3.4,
       rolling_stock_max_speed_multiplier=1.33,
 
-Notea: This mod used to be focused around hunting for shiny qualities within a certain rarity, for specialty stats. This is no longer the predominant philosophy of this mod. Instead, this mod has been shifted to be purely a mod that should create moments of excitement when a shiny event occurs.
+Note: This mod used to be focused around hunting for shiny qualities within a certain rarity, for specialty stats. This is no longer the predominant philosophy of this mod. Instead, this mod has been shifted to be purely a mod that should create moments of excitement when a shiny event occurs.
 
 ***Please contribute constructive feedback if you have an idea!***
